@@ -12,13 +12,11 @@ const ProtectedRoute = () => {
 };
 
 const PublicRoute = () => {
-  const user = getStoredUser();
-  return user ? <Navigate to="/dashboard" replace /> : <Outlet />;
+  return <Outlet />;
 };
 
 const HomeRedirect = () => {
-  const user = getStoredUser();
-  return <Navigate to={user ? "/dashboard" : "/login"} replace />;
+  return <Navigate to="/login" replace />;
 };
 
 const App = () => (

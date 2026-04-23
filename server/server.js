@@ -1,3 +1,4 @@
+require("dns").setServers(["8.8.8.8", "8.8.4.4"]); // Force Google DNS to bypass router DNS blocking Atlas SRV
 const dotenv = require("dotenv");
 const app = require("./app");
 const connectDB = require("./config/db");
